@@ -74,8 +74,8 @@ export const ABOUT_CONTENT = {
     },
     {
       id: 'degree',
-      value: 'B.S. CS',
-      description: 'Computer Science & Software Engineering',
+      value: 'BS SE',
+      description: 'BS Software Engineering — CECOS University',
       accent: false,
     },
   ] satisfies StatItem[],
@@ -248,12 +248,12 @@ export const RESUME_CONTENT: {
     ],
     education: [
       {
-        id: 'bs-cs',
+        id: 'bs-se',
         period: '2018 — 2022',
-        title: 'B.S. in Computer Science',
-        organization: 'National University of Sciences',
+        title: 'BS Software Engineering',
+        organization: 'CECOS University',
         description:
-          'Focused on distributed systems, relational database design, and human-computer interaction.',
+          'Focused on software architecture, distributed systems, relational database design, and human-computer interaction.',
       },
       {
         id: 'linux-foundation',
