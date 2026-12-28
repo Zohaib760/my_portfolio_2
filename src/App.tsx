@@ -13,6 +13,7 @@ import { Toast } from './components/sections/Toast';
 import { SectionDivider } from './components/ui/SectionDivider';
 import { NAV_ITEMS, PROFILE } from './data/portfolioData';
 import type { ProjectItem, SectionId } from './types/portfolio';
+import { downloadAtsCvPdf } from './utils/generateAtsCv';
 
 export function App() {
   const [activeSection, setActiveSection] = useState<SectionId>('home');
@@ -65,8 +66,15 @@ export function App() {
     return () => observer.disconnect();
   }, []);
 
-  const handleDownloadCv = useCallback(() => {
-    showToast(`CV ready — ${PROFILE.cvFileName}`);
+  const handleDownloadCv = useCallback(async () => {
+    try {
+      showToast('Generating ATS-friendly CV...');
+      await downloadAtsCvPdf();
+      showToast(`Downloaded ${PROFILE.cvFileName}`);
+    } catch (error) {
+      console.error('Failed to generate CV PDF:', error);
+      showToast('Could not generate CV PDF. Please try again.');
+    }
   }, [showToast]);
 
   return (
