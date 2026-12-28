@@ -170,9 +170,9 @@ export const PORTFOLIO_CONTENT = {
       categoryLabel: 'FULL STACK WEB PROJECT',
       title: 'Quizeora — Live Classroom Quiz Platform',
       description:
-        'Real-time classroom quiz and exam preparation web platform for hosting live quizzes, managing classes, and practicing MCQs for MDCAT, ECAT, and CSS.',
+        'Real-time multiplayer quiz platform for creating and hosting live quizzes, generating questions with AI, and competing with players in real time.',
       highlights:
-        'Built at AptechSoft with real-time quiz rooms, instant leaderboard scoring, timed MCQ banks, and instructor class management workflows.',
+        'Built at AptechSoft featuring AI-assisted question generation, live multiplayer rooms, gamified leaderboards, and exam practice tracks.',
       image: '/images/project_quizeora_web.jpg',
       imageAlt: 'Quizeora live classroom quiz web platform',
       tags: ['Full Stack Web', 'Real-Time Quizzes', 'EdTech', 'AptechSoft'],
@@ -200,9 +200,9 @@ export const PORTFOLIO_CONTENT = {
       categoryLabel: 'FULL STACK WEB PROJECT',
       title: 'AptechSoft Collab — Team & Task Portal',
       description:
-        'Full-stack team communication and task management web portal streamlining internal engineering sprints, channels, and project tracking.',
+        'Full-stack team collaboration, performance analytics, and task management portal evaluating work progress, deadlines, and deliverable submission quality.',
       highlights:
-        'Combines organized team communication channels, role-based workspace access, sprint task boards, and real-time status updates.',
+        'Features workspace and channel management, on-time completion KPIs, 1-to-5 star deliverables quality scoring, and exportable team performance reports.',
       image: '/images/project_collab_web.jpg',
       imageAlt: 'AptechSoft Collab team communication and task management portal',
       tags: ['Full Stack Web', 'Team Collaboration', 'Task Management'],
@@ -271,11 +271,11 @@ export const PORTFOLIO_CONTENT = {
       id: 'nextcare-pharmacy-desktop',
       category: 'desktop',
       categoryLabel: 'FULL STACK DESKTOP APP',
-      title: 'NextCare Distributors — Pharmacy App',
+      title: 'NextCare Distributors (MedDist) — Pharmacy App',
       description:
-        'Full-stack desktop ERP and inventory system built for NextCare Distributors to manage pharmaceutical stock, batch/expiry tracking, and wholesale billing.',
+        'Full-stack desktop pharmaceutical distribution ERP managing products, pharmacy customers, staff & bookers, sales vs. recovery, and expiry claims.',
       highlights:
-        'Streamlines medicine batch tracking, automated near-expiry alerts, pharmacy client ledgers, wholesale dispatch invoicing, and daily sales reporting.',
+        'Tracks daily invoiced sales, credit recovery, batch stock valuation, quotations, returns, near-expiry alerts (90-day watch), and low-stock reorders.',
       image: '/images/project_nextcare_desktop.jpg',
       imageAlt: 'NextCare Distributors pharmacy desktop ERP application',
       tags: ['Desktop App', 'Pharmacy ERP', 'Inventory & Billing', 'Full Stack'],
@@ -287,9 +287,9 @@ export const PORTFOLIO_CONTENT = {
       categoryLabel: 'FULL STACK DESKTOP APP',
       title: 'Kitab Kor — Admin Desktop App',
       description:
-        'Dedicated full-stack desktop administration studio for managing, uploading, and organizing books, categories, and video lectures for the Kitab Kor platform.',
+        'Full-stack desktop Admin CMS for uploading complete PDF books, organizing categories, managing home promotional banners, and sending app announcements.',
       highlights:
-        'Provides structured content publishing workflows, PDF and lecture metadata management, author categorization, and direct cloud sync to the Google Play app.',
+        'Includes live reader-app sync status, multi-language catalog analytics (Pashto, Arabic, Urdu, English), draft review workflows, and push notifications.',
       image: '/images/project_kitab_kor_desktop.jpg',
       imageAlt: 'Kitab Kor Admin desktop content management application',
       tags: ['Desktop App', 'Admin CMS', 'Cloud Sync', 'Media Publishing'],
