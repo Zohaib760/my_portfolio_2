@@ -38,9 +38,9 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           onClose();
         }
       }}
-      className="fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-page-margin md:p-gutter-lg"
+      className="fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-page-margin md:p-gutter-lg overflow-y-auto"
     >
-      <div className="w-full max-w-xl p-card-pad rounded-md bg-background shadow-neu-modal flex flex-col gap-gutter-md">
+      <div className="w-full max-w-xl p-card-pad rounded-md bg-background shadow-neu-modal flex flex-col gap-gutter-md my-auto">
         <div className="flex items-start justify-between gap-4">
           <div className="flex flex-col gap-1">
             <EyebrowLabel>{project.categoryLabel}</EyebrowLabel>
@@ -73,10 +73,24 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           {project.highlights}
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          {project.tags.map((tag) => (
-            <TechTag key={tag}>{tag}</TechTag>
-          ))}
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div className="flex flex-wrap gap-2">
+            {project.tags.map((tag) => (
+              <TechTag key={tag}>{tag}</TechTag>
+            ))}
+          </div>
+
+          {project.liveHref && (
+            <a
+              href={project.liveHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg shadow-neu-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change shrink-0"
+            >
+              <span>{project.liveLabel === 'Google Play' ? 'View on Google Play' : 'Visit Live Site'}</span>
+              <Icon name="open_in_new" className="text-[18px]" />
+            </a>
+          )}
         </div>
       </div>
     </div>

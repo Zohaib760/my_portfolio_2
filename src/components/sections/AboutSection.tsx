@@ -11,19 +11,25 @@ export function AboutSection() {
       <div className="flex flex-col gap-gutter-lg md:gap-gutter-xl">
         <SectionHeading eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.heading} />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-start">
-          <div className="lg:col-span-7 flex flex-col gap-gutter-md">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-stretch">
+          <div className="lg:col-span-7 flex flex-col justify-between gap-gutter-md">
             <p className="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
               {ABOUT_CONTENT.leadParagraph}
             </p>
             <p className="font-body text-body-md text-on-surface-variant text-pretty">
               {ABOUT_CONTENT.secondaryParagraph}
             </p>
+            <p className="font-body text-body-md text-on-surface-variant text-pretty">
+              {ABOUT_CONTENT.aiParagraph}
+            </p>
+            <p className="font-body text-body-md text-on-surface-variant text-pretty">
+              {ABOUT_CONTENT.devOpsParagraph}
+            </p>
           </div>
 
           <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
             {ABOUT_CONTENT.stats.map((stat) => (
-              <SurfaceCard key={stat.id} as="div" className="flex flex-col gap-1">
+              <SurfaceCard key={stat.id} as="div" className="flex flex-col justify-center gap-1">
                 <span
                   className={`font-headline text-headline-md tabular-nums ${
                     stat.accent ? 'text-primary' : 'text-on-surface'

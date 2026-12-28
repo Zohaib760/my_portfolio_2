@@ -60,8 +60,15 @@ export function Button({
 
   if ('href' in rest && typeof rest.href === 'string') {
     const { href, ...anchorProps } = rest;
+    const isExternal = href.startsWith('http://') || href.startsWith('https://');
     return (
-      <a href={href} className={combinedClassName} {...anchorProps}>
+      <a
+        href={href}
+        target={isExternal ? '_blank' : undefined}
+        rel={isExternal ? 'noopener noreferrer' : undefined}
+        className={combinedClassName}
+        {...anchorProps}
+      >
         {content}
       </a>
     );

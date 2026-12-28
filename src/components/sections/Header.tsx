@@ -37,11 +37,13 @@ export function Header({ activeSection, onSelectSection, onDownloadCv }: HeaderP
           onClick={() => handleMobileNavClick('home')}
           className="flex items-center gap-2.5 md:gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
         >
-          <img
-            src={PROFILE.portraitSrc}
-            alt={PROFILE.fullName}
-            className="w-9 h-9 md:w-10 md:h-10 rounded-full object-cover object-top border-2 border-surface-highlight shadow-neu-avatar"
-          />
+          <span className="w-9 h-9 md:w-10 md:h-10 rounded-full overflow-hidden border-2 border-surface-highlight bg-surface-highlight shadow-neu-avatar shrink-0">
+            <img
+              src={PROFILE.portraitSrc}
+              alt={PROFILE.fullName}
+              className="w-full h-full object-cover object-top"
+            />
+          </span>
           <span className="font-title text-title-md text-on-surface tracking-tight">
             {PROFILE.brandName}
           </span>

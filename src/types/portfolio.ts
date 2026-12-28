@@ -28,7 +28,7 @@ export interface ServiceItem {
   description: string;
 }
 
-export type ProjectCategoryId = 'all' | 'fullstack' | 'mobile' | 'backend';
+export type ProjectCategoryId = 'all' | 'web' | 'mobile' | 'desktop';
 
 export interface ProjectFilterOption {
   id: ProjectCategoryId;
@@ -45,7 +45,9 @@ export interface ProjectItem {
   image: string;
   imageAlt: string;
   tags: string[];
-  githubHref: string;
+  liveHref?: string;
+  liveLabel?: string;
+  statusLabel?: string;
 }
 
 export interface SkillGroup {
@@ -54,7 +56,7 @@ export interface SkillGroup {
   skills: string[];
 }
 
-export type ResumeTabId = 'experience' | 'education';
+export type ResumeTabId = 'experience' | 'education' | 'certifications';
 
 export interface ResumeEntry {
   id: string;
@@ -63,11 +65,14 @@ export interface ResumeEntry {
   title: string;
   organization: string;
   description: string;
+  credentialHref?: string;
+  credentialLabel?: string;
 }
 
 export interface ContactChannel {
   id: string;
   label: string;
+  value?: string;
   icon: string;
   href: string;
 }

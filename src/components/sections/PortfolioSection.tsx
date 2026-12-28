@@ -85,16 +85,27 @@ export function PortfolioSection({ onSelectProject }: PortfolioSectionProps) {
                   onClick={() => onSelectProject(project)}
                   className="inline-flex items-center gap-1.5 font-label text-label-lg text-primary-hover hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm min-h-[44px] transition-colors duration-state-change ease-state-change"
                 >
-                  <span>View Project</span>
+                  <span>View Details</span>
                   <Icon name="arrow_outward" className="text-[16px]" />
                 </button>
 
-                <a
-                  href={project.githubHref}
-                  className="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm min-h-[44px] transition-colors duration-state-change ease-state-change"
-                >
-                  <span>GitHub</span>
-                </a>
+                {project.liveHref ? (
+                  <a
+                    href={project.liveHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface hover:text-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm min-h-[44px] transition-colors duration-state-change ease-state-change"
+                  >
+                    <span>{project.liveLabel ?? 'Live Site'}</span>
+                    <Icon name="open_in_new" className="text-[15px]" />
+                  </a>
+                ) : (
+                  project.statusLabel && (
+                    <span className="px-2.5 py-1 rounded-full bg-surface-highlight border border-divider font-label text-label-md text-on-surface-variant">
+                      {project.statusLabel}
+                    </span>
+                  )
+                )}
               </footer>
             </SurfaceCard>
           ))}

@@ -14,14 +14,14 @@ import type {
 export const PROFILE = {
   brandName: 'ZOHAIB',
   fullName: 'Zohaib Jadoon',
-  roleTitle: 'a Full Stack Developer.',
+  roleTitle: 'a Full Stack Software Developer.',
   eyebrow: 'WELCOME TO MY WORLD',
   heroSummary:
-    'I build reliable web applications, cross-platform mobile apps, and scalable backend APIs with clean architecture and thoughtful user experience.',
-  portraitSrc: '/images/zohaib_portrait_cutout.jpg',
-  portraitAlt: 'Zohaib Jadoon — Software Developer',
+    'Software Developer at AptechSoft building production full-stack web platforms, cross-platform Flutter mobile apps, and business desktop software with clean architecture and modern UI/UX.',
+  portraitSrc: '/images/zohaib_portrait_cutout.png',
+  portraitAlt: 'Zohaib Jadoon — Full Stack Software Developer',
   cvFileName: 'Zohaib_Jadoon_CV.pdf',
-  coreStack: ['React', 'Flutter', 'Laravel'],
+  coreStack: ['Full Stack Web', 'Flutter', 'Desktop Apps', 'Figma UI/UX'],
   copyright: '© 2026 Zohaib Jadoon. All rights reserved.',
 } as const;
 
@@ -36,25 +36,32 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    id: 'github',
-    label: 'GitHub',
-    ariaLabel: 'GitHub profile',
-    icon: 'code',
-    href: '#contact',
-  },
-  {
     id: 'linkedin',
     label: 'LinkedIn',
     ariaLabel: 'LinkedIn profile',
     icon: 'work',
-    href: '#contact',
+    href: 'https://www.linkedin.com/in/zohaib-jadoon-78715828a',
+  },
+  {
+    id: 'whatsapp',
+    label: 'WhatsApp',
+    ariaLabel: 'Chat on WhatsApp (+92 3489900477)',
+    icon: 'chat',
+    href: 'https://wa.me/923489900477',
   },
   {
     id: 'email',
     label: 'Email',
-    ariaLabel: 'Send email',
+    ariaLabel: 'Send email to zohaibjadoon14@gmail.com',
     icon: 'mail',
-    href: '#contact',
+    href: 'mailto:zohaibjadoon14@gmail.com',
+  },
+  {
+    id: 'github',
+    label: 'GitHub',
+    ariaLabel: 'GitHub profile',
+    icon: 'code',
+    href: 'https://github.com/Zohaib760',
   },
 ];
 
@@ -62,20 +69,36 @@ export const ABOUT_CONTENT = {
   eyebrow: 'ABOUT ME',
   heading: 'Who I Am',
   leadParagraph:
-    'I am a software developer focused on building fast, maintainable web and mobile products. From designing relational database schemas in PostgreSQL to crafting responsive interfaces in React and Flutter, I care about clarity at every layer of the stack.',
+    'I am a Software Developer at AptechSoft Peshawar and a BS Software Engineering scholar at CECOS University Peshawar (3.80 CGPA). I specialize in delivering end-to-end software across web platforms, Google Play mobile applications, and enterprise desktop systems.',
   secondaryParagraph:
-    'My background spans full-stack SaaS platforms, RESTful backend services with Laravel, and cross-platform mobile apps backed by Firebase and Supabase.',
+    'From live classroom quiz platforms and internal team collaboration portals to AI-powered learning systems, pharmaceutical distribution ERPs, and FBR tax data suites, I combine solid full-stack engineering with certified Flutter, Figma UI/UX, and Huawei Cloud expertise.',
+  aiParagraph:
+    'On the AI and backend engineering side, I design high-concurrency APIs with Python and FastAPI, orchestrating intelligent LangChain workflows and Retrieval-Augmented Generation (RAG) pipelines backed by vector embeddings and context-aware semantic retrieval.',
+  devOpsParagraph:
+    'To ship resilient software from development to production, I integrate modern DevOps practices—managing containerized builds, automated CI/CD delivery pipelines, cloud server provisioning, and release monitoring for smooth, reliable deployments.',
   stats: [
     {
-      id: 'experience-years',
-      value: '4+ Years',
-      description: 'Production engineering across web & mobile',
+      id: 'cgpa',
+      value: '3.80 CGPA',
+      description: 'BS Software Engineering — CECOS University Peshawar (2023–2027)',
       accent: true,
     },
     {
-      id: 'degree',
-      value: 'BS SE',
-      description: 'BS Software Engineering — CECOS University',
+      id: 'aptechsoft-exp',
+      value: '17+ Months',
+      description: 'Software Developer & Mobile App Engineering at AptechSoft',
+      accent: false,
+    },
+    {
+      id: 'projects-count',
+      value: '10+ Systems',
+      description: 'Full Stack Web, Google Play Mobile & Enterprise Desktop Apps',
+      accent: false,
+    },
+    {
+      id: 'certifications-count',
+      value: '4+ Certs',
+      description: 'IBM, Skillshare/Coursera, IMSciences & Huawei Cloud Certified',
       accent: false,
     },
   ] satisfies StatItem[],
@@ -86,102 +109,205 @@ export const SERVICES_CONTENT = {
   heading: 'What I Do',
   items: [
     {
-      id: 'full-stack',
-      icon: 'layers',
-      title: 'Full Stack Development',
+      id: 'full-stack-web',
+      icon: 'web',
+      title: 'Full Stack Web Development',
       description:
-        'End-to-end web architecture connecting modern React frontends with resilient Laravel and Node.js services.',
+        'Production web platforms, live real-time applications, collaboration portals, and scalable backend APIs built for speed and reliability.',
     },
     {
       id: 'mobile-app',
       icon: 'smartphone',
-      title: 'Mobile App Development',
+      title: 'Flutter Mobile App Development',
       description:
-        'Cross-platform iOS and Android applications built in Flutter and Dart with smooth native performance.',
+        'Cross-platform Android and iOS applications engineered in Flutter and Dart—from Play Store digital libraries to delivery and AI learning apps.',
     },
     {
-      id: 'backend',
-      icon: 'dns',
-      title: 'Backend Development',
+      id: 'desktop-apps',
+      icon: 'desktop_windows',
+      title: 'Full Stack Desktop Applications',
       description:
-        'Secure REST APIs, authentication flows, background queues, and server-side logic engineered for scale.',
+        'Custom desktop ERP, inventory, content publishing, and FBR tax data management systems tailored for business operations.',
     },
     {
-      id: 'web-apps',
-      icon: 'web',
-      title: 'Web Application Development',
-      description:
-        'Interactive single-page dashboards, internal portals, and responsive customer-facing web products.',
-    },
-    {
-      id: 'database',
-      icon: 'database',
-      title: 'Database Integration',
-      description:
-        'Relational modeling, query tuning, and real-time sync using PostgreSQL, Supabase, and Firebase.',
-    },
-    {
-      id: 'ui-implementation',
+      id: 'ui-ux-figma',
       icon: 'design_services',
-      title: 'UI Implementation',
+      title: 'UI/UX Design in Figma',
       description:
-        'Pixel-accurate, WCAG-accessible component systems translated faithfully from design specs to production code.',
+        'User-centered wireframes, interactive prototypes, and accessible design systems translated cleanly into responsive interfaces.',
+    },
+    {
+      id: 'ai-edtech',
+      icon: 'psychology',
+      title: 'AI-Integrated Systems',
+      description:
+        'Intelligent LMS workflows, automated quiz generation, adaptive learning assistants, and data-driven dashboards.',
+    },
+    {
+      id: 'cloud-backend',
+      icon: 'cloud_done',
+      title: 'Cloud & Database Architecture',
+      description:
+        'Relational database modeling, secure authentication, real-time sync, and cloud architecture backed by Huawei Cloud training.',
     },
   ] satisfies ServiceItem[],
 } as const;
 
 export const PORTFOLIO_FILTERS: ProjectFilterOption[] = [
-  { id: 'all', label: 'All' },
-  { id: 'fullstack', label: 'Full Stack' },
-  { id: 'mobile', label: 'Mobile' },
-  { id: 'backend', label: 'Backend' },
+  { id: 'all', label: 'All Projects' },
+  { id: 'web', label: 'Full Stack Web' },
+  { id: 'mobile', label: 'Mobile Apps' },
+  { id: 'desktop', label: 'Desktop Apps' },
 ];
 
 export const PORTFOLIO_CONTENT = {
-  eyebrow: 'VISIT MY PORTFOLIO AND KEEP YOUR FEEDBACK',
-  heading: 'My Portfolio',
+  eyebrow: 'PRODUCTION WEB, MOBILE & DESKTOP SYSTEMS',
+  heading: 'My Projects',
   projects: [
     {
-      id: 'cloud-metrics',
-      category: 'fullstack',
-      categoryLabel: 'FULL STACK WEB APP',
-      title: 'Cloud Metrics Dashboard',
+      id: 'quizeora-web',
+      category: 'web',
+      categoryLabel: 'FULL STACK WEB PROJECT',
+      title: 'Quizeora — Live Classroom Quiz Platform',
       description:
-        'Real-time observability portal tracking API latency, error budgets, and deployment health across clusters.',
+        'Real-time classroom quiz and exam preparation web platform for hosting live quizzes, managing classes, and practicing MCQs for MDCAT, ECAT, and CSS.',
       highlights:
-        'Built with React, TypeScript, Laravel queues, and PostgreSQL time-series partitioning. Reduced incident triage time by 42%.',
-      image: '/images/project_cloud_metrics.jpg',
-      imageAlt: 'Cloud Metrics Dashboard interface',
-      tags: ['React', 'Laravel', 'PostgreSQL'],
-      githubHref: '#contact',
+        'Built at AptechSoft with real-time quiz rooms, instant leaderboard scoring, timed MCQ banks, and instructor class management workflows.',
+      image: '/images/project_quizeora_web.jpg',
+      imageAlt: 'Quizeora live classroom quiz web platform',
+      tags: ['Full Stack Web', 'Real-Time Quizzes', 'EdTech', 'AptechSoft'],
+      liveHref: 'https://quizeora.aptechsoft.com/',
+      liveLabel: 'Live Site',
     },
     {
-      id: 'swiftcart',
+      id: 'aptechsoft-web',
+      category: 'web',
+      categoryLabel: 'FULL STACK WEB PROJECT',
+      title: 'AptechSoft — Digital Engineering Platform',
+      description:
+        'Official corporate web platform for AptechSoft showcasing custom web, mobile, and AI engineering services alongside online credential verification.',
+      highlights:
+        'Features responsive service architecture, portfolio showcases, client inquiry pipelines, and an integrated certificate verification portal.',
+      image: '/images/project_aptechsoft_web.jpg',
+      imageAlt: 'AptechSoft official corporate web platform',
+      tags: ['Full Stack Web', 'Corporate Platform', 'Certificate Verification'],
+      liveHref: 'https://www.aptechsoft.com/',
+      liveLabel: 'Live Site',
+    },
+    {
+      id: 'collab-aptechsoft',
+      category: 'web',
+      categoryLabel: 'FULL STACK WEB PROJECT',
+      title: 'AptechSoft Collab — Team & Task Portal',
+      description:
+        'Full-stack team communication and task management web portal streamlining internal engineering sprints, channels, and project tracking.',
+      highlights:
+        'Combines organized team communication channels, role-based workspace access, sprint task boards, and real-time status updates.',
+      image: '/images/project_collab_web.jpg',
+      imageAlt: 'AptechSoft Collab team communication and task management portal',
+      tags: ['Full Stack Web', 'Team Collaboration', 'Task Management'],
+      liveHref: 'https://collab.aptechsoft.com/',
+      liveLabel: 'Live Site',
+    },
+    {
+      id: 'ai-powered-lms-web',
+      category: 'web',
+      categoryLabel: 'FULL STACK WEB PROJECT • FYP',
+      title: 'AI-Powered LMS — Web Platform (FYP)',
+      description:
+        'Final Year Project full-stack Learning Management System web portal powered by AI for automated quiz generation, lecture assistance, and student analytics.',
+      highlights:
+        'Integrates AI study assistance, instructor course builders, adaptive assessments, mastery tracking, and seamless synchronization with the mobile app.',
+      image: '/images/project_ai_lms_web.jpg',
+      imageAlt: 'AI-Powered Learning Management System web platform',
+      tags: ['Full Stack Web', 'AI Integration', 'LMS', 'Final Year Project'],
+      statusLabel: 'Final Year Project',
+    },
+    {
+      id: 'kitab-kor-mobile',
       category: 'mobile',
-      categoryLabel: 'MOBILE APPLICATION',
-      title: 'SwiftCart Mobile Commerce',
+      categoryLabel: 'FULL STACK MOBILE APP',
+      title: 'Kitab Kor — Islamic Books & Media App',
       description:
-        'Cross-platform shopping app with offline cart persistence, live order tracking, and push notifications.',
+        'Published Google Play mobile application providing a rich digital library of Pashto Islamic books, categorized chapters, and audio/video lectures.',
       highlights:
-        'Engineered in Flutter & Dart with clean BLoC state management and sub-second catalog filtering.',
-      image: '/images/project_flutter_commerce.jpg',
-      imageAlt: 'SwiftCart Flutter Mobile App',
-      tags: ['Flutter', 'Dart', 'Firebase'],
-      githubHref: '#contact',
+        'Live on Google Play Store with fast book indexing, offline reading support, multimedia lecture streaming, and real-time catalog updates from the admin suite.',
+      image: '/images/project_kitab_kor_mobile.jpg',
+      imageAlt: 'Kitab Kor mobile app on Google Play Store',
+      tags: ['Flutter', 'Dart', 'Google Play', 'Full Stack Mobile'],
+      liveHref:
+        'https://play.google.com/store/apps/details?id=com.pashtobooks.pashtoislamicbooks&pcampaignid=web_share',
+      liveLabel: 'Google Play',
     },
     {
-      id: 'schemaflow',
-      category: 'backend',
-      categoryLabel: 'BACKEND & DATA',
-      title: 'SchemaFlow API Gateway',
+      id: 'ai-powered-lms-mobile',
+      category: 'mobile',
+      categoryLabel: 'FULL STACK MOBILE APP • FYP',
+      title: 'AI-Powered LMS — Mobile App (FYP)',
       description:
-        'Multi-tenant REST gateway with role-based access control, automated rate limiting, and query auditing.',
+        'Cross-platform mobile learning companion for my Final Year Project, bringing AI tutoring, interactive quizzes, and course modules to students on the go.',
       highlights:
-        'Powered by PHP 8, Laravel, and Supabase/PostgreSQL row-level security policies.',
-      image: '/images/project_api_gateway.jpg',
-      imageAlt: 'SchemaFlow API & Database Explorer',
-      tags: ['PHP', 'Laravel', 'Supabase'],
-      githubHref: '#contact',
+        'Engineered in Flutter with real-time progress sync to the web LMS, conversational AI concept explanations, and mobile-friendly practice assessments.',
+      image: '/images/project_ai_lms_mobile.jpg',
+      imageAlt: 'AI-Powered LMS Flutter mobile companion application',
+      tags: ['Flutter', 'AI Tutor', 'Cross-Platform', 'Final Year Project'],
+      statusLabel: 'Final Year Project',
+    },
+    {
+      id: 'freshcart-mobile',
+      category: 'mobile',
+      categoryLabel: 'FULL STACK MOBILE APP',
+      title: 'FreshCart — Online Grocery Shopping & Delivery',
+      description:
+        'Full-stack mobile grocery commerce and delivery application featuring category browsing, smart basket checkout, promotions, and live order tracking.',
+      highlights:
+        'Designed for fast daily grocery ordering with intuitive product search, real-time stock status, cart management, and step-by-step delivery status updates.',
+      image: '/images/project_freshcart_mobile.jpg',
+      imageAlt: 'FreshCart online grocery shopping and delivery mobile app',
+      tags: ['Flutter', 'E-Commerce', 'Delivery Tracking', 'Full Stack'],
+      statusLabel: 'Mobile Commerce',
+    },
+    {
+      id: 'nextcare-pharmacy-desktop',
+      category: 'desktop',
+      categoryLabel: 'FULL STACK DESKTOP APP',
+      title: 'NextCare Distributors — Pharmacy App',
+      description:
+        'Full-stack desktop ERP and inventory system built for NextCare Distributors to manage pharmaceutical stock, batch/expiry tracking, and wholesale billing.',
+      highlights:
+        'Streamlines medicine batch tracking, automated near-expiry alerts, pharmacy client ledgers, wholesale dispatch invoicing, and daily sales reporting.',
+      image: '/images/project_nextcare_desktop.jpg',
+      imageAlt: 'NextCare Distributors pharmacy desktop ERP application',
+      tags: ['Desktop App', 'Pharmacy ERP', 'Inventory & Billing', 'Full Stack'],
+      statusLabel: 'Enterprise Desktop',
+    },
+    {
+      id: 'kitab-kor-admin-desktop',
+      category: 'desktop',
+      categoryLabel: 'FULL STACK DESKTOP APP',
+      title: 'Kitab Kor — Admin Desktop App',
+      description:
+        'Dedicated full-stack desktop administration studio for managing, uploading, and organizing books, categories, and video lectures for the Kitab Kor platform.',
+      highlights:
+        'Provides structured content publishing workflows, PDF and lecture metadata management, author categorization, and direct cloud sync to the Google Play app.',
+      image: '/images/project_kitab_kor_desktop.jpg',
+      imageAlt: 'Kitab Kor Admin desktop content management application',
+      tags: ['Desktop App', 'Admin CMS', 'Cloud Sync', 'Media Publishing'],
+      statusLabel: 'Admin Desktop Suite',
+    },
+    {
+      id: 'nazir-khan-fbr-desktop',
+      category: 'desktop',
+      categoryLabel: 'FULL STACK DESKTOP APP',
+      title: 'Nazir Khan Associates — FBR Data Management App',
+      description:
+        'Custom full-stack desktop data management system for Nazir Khan Associates to organize taxpayer registries, FBR compliance records, and tax filings.',
+      highlights:
+        'Centralizes NTN/STRN client profiles, sales tax annexures, withholding statements, invoice reconciliation, and structured FBR return exports.',
+      image: '/images/project_nazir_fbr_desktop.jpg',
+      imageAlt: 'Nazir Khan Associates FBR tax data management desktop app',
+      tags: ['Desktop App', 'FBR Tax Data', 'Records & Reporting', 'Full Stack'],
+      statusLabel: 'Enterprise Desktop',
     },
   ] satisfies ProjectItem[],
 } as const;
@@ -191,24 +317,24 @@ export const SKILLS_CONTENT = {
   heading: 'Skills & Technologies',
   groups: [
     {
-      id: 'frontend',
-      title: 'Frontend',
-      skills: ['React', 'JavaScript', 'Tailwind CSS'],
+      id: 'web-development',
+      title: 'Full Stack Web',
+      skills: ['React', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'REST APIs'],
     },
     {
-      id: 'backend',
-      title: 'Backend',
-      skills: ['Laravel', 'PHP', 'REST APIs'],
+      id: 'mobile-desktop',
+      title: 'Mobile & Desktop',
+      skills: ['Flutter', 'Dart', 'Desktop Apps', 'Cross-Platform UI'],
     },
     {
-      id: 'mobile',
-      title: 'Mobile',
-      skills: ['Flutter', 'Dart', 'Firebase'],
+      id: 'backend-cloud',
+      title: 'AI, Backend & DevOps',
+      skills: ['Python', 'FastAPI', 'LangChain', 'RAG', 'Huawei Cloud', 'DevOps'],
     },
     {
-      id: 'database-tools',
-      title: 'Database & Tools',
-      skills: ['PostgreSQL', 'Supabase', 'Git'],
+      id: 'design-tools',
+      title: 'UI/UX & Workflow',
+      skills: ['Figma UI/UX', 'Prototyping', 'Git & GitHub', 'AI Integration'],
     },
   ] satisfies SkillGroup[],
 } as const;
@@ -219,49 +345,89 @@ export const RESUME_CONTENT: {
   tabs: { id: ResumeTabId; label: string }[];
   entries: Record<ResumeTabId, ResumeEntry[]>;
 } = {
-  eyebrow: 'CAREER & EDUCATION',
+  eyebrow: 'EXPERIENCE, EDUCATION & CERTIFICATIONS',
   heading: 'My Resume',
   tabs: [
     { id: 'experience', label: 'Experience' },
     { id: 'education', label: 'Education' },
+    { id: 'certifications', label: 'Training & Certifications' },
   ],
   entries: {
     experience: [
       {
-        id: 'northstar',
-        period: '2024 — PRESENT',
-        badge: 'Full-Time',
-        title: 'Senior Full Stack Developer',
-        organization: 'Northstar Digital Systems',
+        id: 'aptechsoft-developer',
+        period: '11 MONTHS — PRESENT',
+        badge: 'Part-Time • Continuing',
+        title: 'Software Developer',
+        organization: 'AptechSoft — Peshawar',
         description:
-          'Leading React and Laravel architecture for multi-tenant SaaS products and mentoring junior engineers.',
+          'Developing and maintaining production full-stack web platforms (including Quizeora, AptechSoft Collab, and corporate web systems), cross-platform mobile applications, and desktop business solutions.',
       },
       {
-        id: 'crescent',
-        period: '2022 — 2024',
-        badge: 'Full-Time',
-        title: 'Mobile & Backend Engineer',
-        organization: 'Crescent App Studio',
+        id: 'aptechsoft-internship',
+        period: '6 MONTHS INTERNSHIP',
+        badge: 'Verified Certificate',
+        title: 'Mobile App Developer Intern',
+        organization: 'AptechSoft — Peshawar',
         description:
-          'Shipped cross-platform Flutter applications integrated with Firebase, Supabase, and PostgreSQL backends.',
+          'Completed an intensive 6-month mobile application development internship building cross-platform Flutter apps, integrating RESTful backends, and shipping polished user interfaces.',
+        credentialHref: 'https://www.aptechsoft.com/verify-certificate?search=INT-2025-004',
+        credentialLabel: 'Verify Certificate (INT-2025-004)',
       },
     ],
     education: [
       {
-        id: 'bs-se',
-        period: '2018 — 2022',
+        id: 'bs-se-cecos',
+        period: '2023 — 2027',
+        badge: 'CGPA: 3.80',
         title: 'BS Software Engineering',
-        organization: 'CECOS University',
+        organization: 'CECOS University — Peshawar',
         description:
-          'Focused on software architecture, distributed systems, relational database design, and human-computer interaction.',
+          'Undergraduate scholar maintaining a 3.80 CGPA with focus on software architecture, full-stack web & mobile engineering, database systems, and building an AI-Powered LMS (Web & Mobile) as Final Year Project.',
+      },
+    ],
+    certifications: [
+      {
+        id: 'ibm-flutter',
+        period: 'SPECIALIZATION',
+        badge: 'IBM • Coursera',
+        title: 'Flutter App Development Specialization',
+        organization: 'IBM',
+        description:
+          'Comprehensive specialization covering Flutter widget architecture, Dart programming, state management, cross-platform mobile UI, and backend API integration.',
+        credentialHref:
+          'https://www.coursera.org/account/accomplishments/specialization/SZ5C7V1LD0LK',
+        credentialLabel: 'View Coursera Certificate',
       },
       {
-        id: 'linux-foundation',
-        period: '2023',
-        title: 'Cloud & PostgreSQL Certification',
-        organization: 'Linux Foundation Training',
+        id: 'figma-uiux',
+        period: 'SPECIALIZATION',
+        badge: 'Skillshare • Coursera',
+        title: 'Figma UI/UX Design Essentials Specialization',
+        organization: 'Skillshare (via Coursera)',
         description:
-          'Database performance tuning, indexing strategies, and containerized API deployment.',
+          'Mastered user interface design fundamentals, user flows, wireframing, interactive prototyping, and reusable component design systems in Figma.',
+        credentialHref:
+          'https://www.coursera.org/account/accomplishments/specialization/QGZ3LF5W8BFT',
+        credentialLabel: 'View Coursera Certificate',
+      },
+      {
+        id: 'imsciences-fullstack',
+        period: '3 MONTHS TRAINING',
+        badge: '3 Months',
+        title: 'Full Stack Web Development',
+        organization: 'IMSciences — Peshawar',
+        description:
+          'Hands-on 3-month training program covering modern frontend interfaces, server-side web architecture, relational databases, and full-stack deployment.',
+      },
+      {
+        id: 'huawei-cloud-corvit',
+        period: '3 MONTHS TRAINING',
+        badge: '3 Months',
+        title: 'Huawei Cloud Solution Architect',
+        organization: 'Corvit Systems — Peshawar',
+        description:
+          'Practical 3-month cloud architecture training focused on Huawei Cloud compute, networking, storage, security, and scalable cloud deployment topologies.',
       },
     ],
   },
@@ -270,12 +436,37 @@ export const RESUME_CONTENT: {
 export const CONTACT_CONTENT = {
   eyebrow: 'GET IN TOUCH',
   heading: 'Contact Me',
-  cardTitle: 'Let’s build something together',
+  cardTitle: 'Let’s build something impactful',
   cardDescription:
-    'Available for full-stack web applications, mobile builds, and technical consulting. Reach out via the form or connect directly.',
+    'Available for full-stack web platforms, Flutter mobile apps, and custom desktop software. Connect with me directly through any channel below.',
   channels: [
-    { id: 'email', label: 'Email', icon: 'mail', href: 'mailto:' },
-    { id: 'linkedin', label: 'LinkedIn', icon: 'work', href: '#contact' },
-    { id: 'github', label: 'GitHub', icon: 'code', href: '#contact' },
+    {
+      id: 'email',
+      label: 'Email',
+      value: 'zohaibjadoon14@gmail.com',
+      icon: 'mail',
+      href: 'mailto:zohaibjadoon14@gmail.com',
+    },
+    {
+      id: 'whatsapp',
+      label: 'WhatsApp',
+      value: '+92 3489900477',
+      icon: 'chat',
+      href: 'https://wa.me/923489900477',
+    },
+    {
+      id: 'linkedin',
+      label: 'LinkedIn',
+      value: 'linkedin.com/in/zohaib-jadoon-78715828a',
+      icon: 'work',
+      href: 'https://www.linkedin.com/in/zohaib-jadoon-78715828a',
+    },
+    {
+      id: 'github',
+      label: 'GitHub',
+      value: 'github.com/Zohaib760',
+      icon: 'code',
+      href: 'https://github.com/Zohaib760',
+    },
   ] satisfies ContactChannel[],
 } as const;
